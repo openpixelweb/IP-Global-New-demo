@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import LoaderSvg from '../assets/images/header/loader.svg';
+import LoaderSvg from '../assets/images/favicon.png';
 
 const Preloader: React.FC = () => {
     const [isLoading, setIsLoading] = useState<boolean>(true);
