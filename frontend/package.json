@@ -1,13 +1,19 @@
 {
-  "name": "sunstar",
+  "name": "ip-global-services",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "gcp-build": "npm run build",
+    "start": "serve -s dist -l 8080",
     "lint": "eslint .",
     "preview": "vite preview"
+  },
+  "engines": {
+    "node": "22.x",
+    "npm": "10.x"
   },
   "dependencies": {
     "react": "^19.2.0",
@@ -16,6 +22,7 @@
     "react-router-dom": "^7.9.6",
     "react-slick": "^0.31.0",
     "remixicon": "^4.7.0",
+    "serve": "^14.2.4",
     "slick-carousel": "^1.8.1",
     "swiper": "^12.0.3"
   },

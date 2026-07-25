@@ -2,7 +2,6 @@ import React, { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 
 import LogoSvg from "../assets/images/logo.png";
-import BtnImageTwo from "../assets/images/hero/btn-image-two.svg";
 import CloseWhiteSvg from "../assets/images/header/close-white.svg";
 import CloseSvg from "../assets/images/header/close.svg";
 
