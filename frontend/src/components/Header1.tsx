@@ -19,23 +19,23 @@ const menuItems: MenuItem[] = [
     },
     {
         title: "Company",
-        link: "/Company"
+        link: "#"
     },
     {
         title: "Capabilities",
-        link: "/Capabilities"
+        link: "#"
     },
     {
         title: "Industries",
-        link: "/Industries"
+        link: "#"
     },
     {
         title: "Training",
-        link: "/Training"
+        link: "#"
     },
     {
         title: "Insights",
-        link: "/Insights"
+        link: "#"
     },
 ];
 
