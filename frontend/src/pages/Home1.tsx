@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import CallIconSvg from "../assets/images/prosess/call-icon.svg";
 import ProcessSec from "../components/ProcessSec.tsx";
 import Blog from "../components/Blog.tsx";
-
+import BannerLogoSvg from "../assets/images/banner-icon.png";
 
 
 
@@ -15,52 +15,71 @@ const Home1: React.FC = () => {
             {/* ========== HERO / SLIDER ========== */}
             
 {/* ========== STATIC HERO BANNER ========== */}
-    <section className="ipgs-static-banner">
-        <div className="container">
-            <div className="data-hero-home ipgs-banner-content">
-                <p className="ipgs-banner-eyebrow">
-                    IT <span>•</span> CLOUD <span>•</span> SECURITY{" "}
-                    <span>•</span> TELECOM
-                </p>
+{/* ========== FULL-SCREEN STATIC HERO BANNER ========== */}
+<section className="ipgs-static-banner">
+    {/* CSS grid decoration */}
+    <div
+        className="ipgs-banner-grid"
+        aria-hidden="true"
+    />
 
-                <h1 className="home-hero-title ipgs-banner-title">
-                    One Technology Partner.
-                    <span>Built for What’s Next.</span>
-                </h1>
+    {/* Background glow */}
+    <div
+        className="ipgs-banner-glow"
+        aria-hidden="true"
+    />
 
-                <p className="home-desc-made ipgs-banner-description">
-                    IP Global Services designs, delivers and manages secure,
-                    scalable technology solutions that help businesses stay
-                    connected, operate efficiently and grow with confidence.
-                </p>
+    <div className="container ipgs-banner-container">
+        <div className="data-hero-home ipgs-banner-content">
+            <p className="ipgs-banner-eyebrow">
+                IT <span>•</span> CLOUD <span>•</span>
+                SECURITY <span>•</span> TELECOM
+            </p>
 
-                <div className="ipgs-banner-actions">
-                    <Link
-                        to="#"
-                        className="button d-inline-flex"
-                    >
-                        <span className="btn-text">
-                            Explore Our Capabilities
-                        </span>
+            <h1 className="home-hero-title ipgs-banner-title">
+                One Technology Partner.
+                <span>Built for What’s Next.</span>
+            </h1>
 
-                        
-                    </Link>
+            <p className="home-desc-made ipgs-banner-description">
+                IP Global Services designs, delivers and manages secure,
+                scalable technology solutions that help businesses stay
+                connected, operate efficiently and grow with confidence.
+            </p>
 
-                    <Link
-                        to="#"
-                        className="ipgs-secondary-button d-inline-flex"
-                    >
-                        <span>Talk to an Expert</span>
-                    </Link>
-                </div>
+            <div className="ipgs-banner-actions">
+                <Link
+                    to="#"
+                    className="button d-inline-flex"
+                >
+                    <span className="btn-text">
+                        Explore Our Capabilities
+                    </span>
+                </Link>
 
-                <p className="ipgs-banner-supporting">
-                    Supporting businesses across the United Kingdom, India,
-                    UAE, Poland and Australia.
-                </p>
+                <Link
+                    to="#"
+                    className="ipgs-secondary-button d-inline-flex"
+                >
+                    <span>Talk to an Expert</span>
+                </Link>
             </div>
+
+            <p className="ipgs-banner-supporting">
+                Supporting businesses across the United Kingdom, India,
+                UAE, Poland and Australia.
+            </p>
         </div>
-    </section>
+    </div>
+
+    {/* Crops the existing logo and displays only its icon */}
+    <div
+        className="ipgs-banner-logo-mark"
+        aria-hidden="true"
+    >
+        <img src={BannerLogoSvg} alt="" />
+    </div>
+</section>
 
 
 
