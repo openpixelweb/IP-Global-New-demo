@@ -14,27 +14,23 @@ interface MenuItem {
 // Menu items data
 const menuItems: MenuItem[] = [
     {
-        title: "Home",
+        title: "What We Do",
         link: "/"
     },
     {
-        title: "Company",
+        title: "Who We Help",
         link: "#"
     },
     {
-        title: "Capabilities",
+        title: "Our Partners",
         link: "#"
     },
     {
-        title: "Industries",
+        title: "Learn & Explore",
         link: "#"
     },
     {
-        title: "Training",
-        link: "#"
-    },
-    {
-        title: "Insights",
+        title: "About Us",
         link: "#"
     },
 ];

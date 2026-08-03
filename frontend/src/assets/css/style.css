@@ -127,6 +127,7 @@ body {
     position: fixed;
     top: 0px;
     left: 0px;
+    background-color: #000000;
 }
 
 .header2 .design-data {
@@ -203,7 +204,7 @@ body {
 }
 
 .navbar-anchor {
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 600;
     line-height: 24px;
     color: #FFF;
@@ -7228,7 +7229,7 @@ li.slick-active {
     position: relative;
     z-index: 4;
 
-    width: 100%;
+    /* width: 100%; */
 }
 
 /* =========================================================
@@ -7699,7 +7700,7 @@ li.slick-active {
         margin-top: 14px;
 
         font-size: clamp(42px, 4.8vw, 45px);
-        line-height: 1.05;
+        line-height: 62px;
     }
 
     .ipgs-banner-description {
@@ -7711,7 +7712,7 @@ li.slick-active {
     }
 
     .ipgs-banner-actions {
-        margin-top: 22px;
+        margin-top: 43px;
     }
 
     .ipgs-banner-actions .button,

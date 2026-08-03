@@ -31,21 +31,21 @@ const Home1: React.FC = () => {
 
     <div className="container ipgs-banner-container">
         <div className="data-hero-home ipgs-banner-content">
-            <p className="ipgs-banner-eyebrow">
+            {/* <p className="ipgs-banner-eyebrow">
                 IT <span>•</span> CLOUD <span>•</span>
                 SECURITY <span>•</span> TELECOM
-            </p>
+            </p> */}
 
             <h1 className="home-hero-title ipgs-banner-title">
                 One Technology Partner.
                 <span>Built for What’s Next.</span>
             </h1>
 
-            <p className="home-desc-made ipgs-banner-description">
+            {/* <p className="home-desc-made ipgs-banner-description">
                 IP Global Services designs, delivers and manages secure,
                 scalable technology solutions that help businesses stay
                 connected, operate efficiently and grow with confidence.
-            </p>
+            </p> */}
 
             <div className="ipgs-banner-actions">
                 <Link
@@ -65,20 +65,20 @@ const Home1: React.FC = () => {
                 </Link>
             </div>
 
-            <p className="ipgs-banner-supporting">
+            {/* <p className="ipgs-banner-supporting">
                 Supporting businesses across the United Kingdom, India,
                 UAE, Poland and Australia.
-            </p>
+            </p> */}
         </div>
     </div>
 
     {/* Crops the existing logo and displays only its icon */}
-    <div
+    {/* <div
         className="ipgs-banner-logo-mark"
         aria-hidden="true"
     >
         <img src={BannerLogoSvg} alt="" />
-    </div>
+    </div> */}
 </section>
 
 
