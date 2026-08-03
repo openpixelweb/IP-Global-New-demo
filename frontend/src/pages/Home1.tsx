@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import CallIconSvg from "../assets/images/prosess/call-icon.svg";
 import ProcessSec from "../components/ProcessSec.tsx";
 import Blog from "../components/Blog.tsx";
-import BannerLogoSvg from "../assets/images/banner-icon.png";
+// import BannerLogoSvg from "../assets/images/banner-icon.png";
 
 
 
